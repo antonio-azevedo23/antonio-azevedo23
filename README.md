@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Antonio
 
-<!--
-**antonio-azevedo23/antonio-azevedo23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia de Software (4º semestre)
+💻 Técnico de Informática na Anhanguera
+🚀 Em busca da minha primeira oportunidade como desenvolvedor
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias que estou estudando
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* Java
+* HTML e CSS
+* Git e GitHub
+
+## 📌 Objetivo
+
+Conseguir minha primeira oportunidade na área de desenvolvimento e evoluir como engenheiro de software, criando projetos práticos e adquirindo experiência real.
+
+## 📫 Contato
+
+* LinkedIn: (https://www.linkedin.com/in/antonio-deazevedo/)
